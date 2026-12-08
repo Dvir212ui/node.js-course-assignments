@@ -1,5 +1,5 @@
 /*
- * ליאן דיאבאת, דביר אוחנה
+ * דביר אוחנה ליאן דיאבאת
  * File description: Express server with two global middlewares ("Hello1", "Hello2") and routing for /users and all other paths
  */
 
@@ -21,13 +21,13 @@ app.use((req, res, next) => {
   next();//Passes control to the next middleware
 });
 
-//Specific route
+// Specific route
 app.use('/users', (req, res) => {
   res.write('<h1>Users Page</h1>');
   res.end();//Ends the response
 });
 
-//Default route
+// Default route
 app.use('/', (req, res) => {
   res.write('<h1>Welcome to the Main Page</h1>');
   res.end();//Ends the response
